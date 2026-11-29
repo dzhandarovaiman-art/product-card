@@ -17,135 +17,35 @@
     <button id="show-log-alert-button" class="control-btn">Консоль и Alert</button>
     <button id="toggle-color-button" class="control-btn">Переключить мой цвет</button>
   </div>
-      <ul class="catalog__list">
+       <ul class="catalog__list"></ul>
+
+      <template id="product-template">
         <li class="catalog__item">
           <article class="product-card">
-            <img class="product-card__image" src="images/moisturizing-mousse.png" alt="Увлажняющий мусс">
-            <span class="product-card__skin-type">для нормальной кожи</span>
-            <h2 class="product-card__title">Увлажняющий мусс</h2>
-            <p class="product-card__description">
-              Глубоко увлажняют кожу лица, оставляя её мягкой и гладкой.
-            </p>
+            <img class="product-card__image" src="" alt="" />
+            <span class="product-card__skin-type"></span>
+            <h2 class="product-card__title"></h2>
+            <p class="product-card__description"></p>
 
             <div class="product-card__compound">
               <span class="product-card__compound-title">Состав:</span>
-              <ul class="product-card__compound-list">
-                <li class="product-card__compound-item">активные натуральные комплексы</li>
-                <li class="product-card__compound-item">витамины С, А, PP, В И Е</li>
-                <li class="product-card__compound-item">солнцезащитные компоненты</li>
-              </ul>
+              <ul class="product-card__compound-list"></ul>
             </div>
 
             <div class="product-card__footer">
               <span class="product-card__price-label">Цена</span>
-              <span class="product-card__price-value">2 750 ₽</span>
+              <span class="product-card__price-value"></span>
             </div>
           </article>
         </li>
-        <li class="catalog__item">
-          <article class="product-card">
-            <img class="product-card__image" src="images/moisturizing-mask.png" alt="Увлажняющая маска">
-            <span class="product-card__skin-type">для нормальной кожи</span>
-            <h2 class="product-card__title">Увлажняющая маска</h2>
-            <p class="product-card__description">
-              Способствует удерживанию влаги в верхних слоях кожи.
-            </p>
+      </template>
+    </div>
+  </section>
 
-            <div class="product-card__compound">
-              <span class="product-card__compound-title">Состав:</span>
-              <ul class="product-card__compound-list">
-                <li class="product-card__compound-item">воски</li>
-                <li class="product-card__compound-item">минералы</li>
-                <li class="product-card__compound-item">масла</li>
-              </ul>
-            </div>
-
-            <div class="product-card__footer">
-              <span class="product-card__price-label">Цена</span>
-              <span class="product-card__price-value">3 500 ₽</span>
-            </div>
-          </article>
-            </li>
-
-                
-            <li li class="catalog__item">
-          <article class="product-card">
-            <img class="product-card__image" src="images/cleansing-gel.png" alt="Гель для умывания">
-            <span class="product-card__skin-type">для нормальной кожи</span>
-            <h2 class="product-card__title">Гель для умывания</h2>
-            <p class="product-card__description">
-              Интенсивно очищает, не повреждает защитный барьер кожи.
-            </p>
-
-            <div class="product-card__compound">
-              <span class="product-card__compound-title">Состав:</span>
-              <ul class="product-card__compound-list">
-                <li class="product-card__compound-item">минералы</li>
-                <li class="product-card__compound-item">витамины С, А, PP, В И Е</li>
-                <li class="product-card__compound-item">солнцезащитные компоненты</li>
-              </ul>
-            </div>
-
-            <div class="product-card__footer">
-              <span class="product-card__price-label">Цена</span>
-              <span class="product-card__price-value">1 650 ₽</span>
-            </div>
-          </article>
-        </li>
-
-            <li class="catalog__item">
-          <article class="product-card">
-            <img class="product-card__image" src="images/git-set-number-one.png" alt="Подарочный набор №1">
-            <span class="product-card__skin-type">для нормальной кожи</span>
-            <h2 class="product-card__title">Подарочный набор №1</h2>
-            <p class="product-card__description">
-              Набор, состоящий из увлажняющего крема и маски.
-            </p>
-
-            <div class="product-card__compound">
-              <span class="product-card__compound-title">Состав:</span>
-              <ul class="product-card__compound-list">
-                <li class="product-card__compound-item">воски</li>
-                <li class="product-card__compound-item">минералы</li>
-                <li class="product-card__compound-item">масла</li>
-              </ul>
-            </div>
-
-            <div class="product-card__footer">
-              <span class="product-card__price-label">Цена</span>
-              <span class="product-card__price-value">4 750 ₽</span>
-            </div>
-          </article>
-        </li>
-                
-            <li class="catalog__item">
-          <article class="product-card">
-            <img class="product-card__image" src="images/gift-set-number-five.png" alt="Подарочный набор №5">
-            <span class="product-card__skin-type">для нормальной кожи</span>
-            <h2 class="product-card__title">Подарочный набор №5</h2>
-            <p class="product-card__description">
-              Весь набор средств в удобной косметичке.
-            </p>
-
-            <div class="product-card__compound">
-              <span class="product-card__compound-title">Состав:</span>
-              <ul class="product-card__compound-list">
-                <li class="product-card__compound-item">воски</li>
-                <li class="product-card__compound-item">минералы</li>
-                <li class="product-card__compound-item">масла</li>
-              </ul>
-            </div>
-
-            <div class="product-card__footer">
-              <span class="product-card__price-label">Цена</span>
-              <span class="product-card__price-value">7 520 ₽</span>
-            </div>
-          </article>
-        </li>
-        </ul>
         <script src="main.js"></script>
         <script src="homework-7.js"></script>
         <script src="homework-8.js"></script>
         <script type="module" src="./homework-9.js"></script>
+        <script type="module" src="./homework-10.js"></script>
 </body>
 </html>
