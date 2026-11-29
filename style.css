@@ -155,3 +155,211 @@ body {
   background-color: #515076;
   border-color: #515076;
 }
+
+.footer {
+  background-color: #1f2937;
+  color: #f9fafb;
+  padding: 40px 20px;
+  margin-top: 60px;
+}
+
+.footer__container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer__list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+.footer__link {
+  color: #d1d5db;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer__link:hover {
+  color: #ffffff;
+}
+
+.subscribe-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.subscribe-form__label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.subscribe-form__controls {
+  display: flex;
+  gap: 10px;
+}
+
+.subscribe-form__input {
+  padding: 10px 14px;
+  border: 1px solid #4b5563;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.subscribe-form__input:focus {
+  border-color: #3b82f6;
+}
+
+.subscribe-form__btn {
+  padding: 10px 20px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.subscribe-form__btn:hover {
+  background-color: #2563eb;
+}
+
+.subscribe-form__error {
+  color: #f87171;
+  font-size: 13px;
+  min-height: 18px;
+}
+
+.register-open-btn {
+  padding: 10px 20px;
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.register-open-btn:hover {
+  background-color: #059669;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+}
+
+.modal.modal-showed {
+  display: block;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.modal__content {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #ffffff;
+  color: #1f2937;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 420px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  z-index: 1001;
+}
+
+.modal__close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 26px;
+  color: #6b7280;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.modal__close:hover {
+  color: #111827;
+}
+
+.modal__title {
+  margin-bottom: 18px;
+  font-size: 22px;
+  text-align: center;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.register-form__group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.register-form__group label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #374151;
+}
+
+.register-form__group input {
+  padding: 9px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.register-form__group input:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.register-form__error {
+  color: #ef4444;
+  font-size: 13px;
+  min-height: 18px;
+  margin: 0;
+}
+
+.register-form__submit {
+  padding: 11px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.register-form__submit:hover {
+  background-color: #2563eb;
+}

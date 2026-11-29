@@ -9,6 +9,7 @@
 <body>
     <section class="catalog">
     <div class="catalog__container">
+      <button type="button" id="openModalBtn" class="register-open-btn">Регистрация</button>
       <h1 class="catalog__title">Выбери свой продукт</h1>
   <div class="controls">
     <button id="change-color-card-button" class="control-btn">Сменить цвет первой карточки</button>
@@ -143,9 +144,88 @@
           </article>
         </li>
         </ul>
+        </div>
+    </section>
+
+<footer class="footer">
+<div class="footer__container">
+    <nav class="footer__nav" aria-label="Навигация в подвале">
+      <ul class="footer__list">
+        <li><a href="#about" class="footer__link">О нас</a></li>
+        <li><a href="#services" class="footer__link">Услуги</a></li>
+        <li><a href="#contacts" class="footer__link">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__subscribe">
+      <form id="subscribeForm" class="subscribe-form" novalidate>
+        <label for="emailInput" class="subscribe-form__label">
+          Подпишитесь на рассылку:
+        </label>
+        <div class="subscribe-form__controls">
+          <input 
+            type="email" 
+            id="emailInput" 
+            name="email" 
+            class="subscribe-form__input" 
+            placeholder="example@mail.ru" 
+            required
+          >
+          <button type="submit" class="subscribe-form__btn">Подписаться</button>
+        </div>
+        <span id="errorMessage" class="subscribe-form__error"></span>
+      </form>
+    </div>
+  </div>
+</footer>
+<div id="registerModal" class="modal">
+    <div id="modalOverlay" class="overlay"></div>
+
+    <div class="modal__content">
+      <button type="button" id="closeModalBtn" class="modal__close" aria-label="Закрыть">&times;</button>
+      <h2 class="modal__title">Регистрация</h2>
+
+      <form id="registerForm" class="register-form" novalidate>
+        <div class="register-form__group">
+          <label for="firstName">Имя:</label>
+          <input type="text" id="firstName" name="firstName" placeholder="Введите ваше имя" required minlength="2">
+        </div>
+
+        <div class="register-form__group">
+          <label for="lastName">Фамилия:</label>
+          <input type="text" id="lastName" name="lastName" placeholder="Введите вашу фамилию" required minlength="2">
+        </div>
+
+        <div class="register-form__group">
+          <label for="birthDate">Дата рождения:</label>
+          <input type="date" id="birthDate" name="birthDate" required>
+        </div>
+
+        <div class="register-form__group">
+          <label for="login">Логин:</label>
+          <input type="text" id="login" name="login" placeholder="Придумайте логин" required minlength="3">
+        </div>
+
+        <div class="register-form__group">
+          <label for="password">Пароль:</label>
+          <input type="password" id="password" name="password" placeholder="Введите пароль" required minlength="6">
+        </div>
+
+        <div class="register-form__group">
+          <label for="confirmPassword">Повторите пароль:</label>
+          <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Повторите пароль" required minlength="6">
+        </div>
+
+        <p id="registerError" class="register-form__error"></p>
+
+        <button type="submit" class="register-form__submit">Зарегистрироваться</button>
+      </form>
+    </div>
+  </div>
         <script src="main.js"></script>
         <script src="homework-7.js"></script>
         <script src="homework-8.js"></script>
         <script type="module" src="./homework-9.js"></script>
+        <script src="homework-11.js"></script>
 </body>
 </html>
