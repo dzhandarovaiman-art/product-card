@@ -16,6 +16,7 @@
     <button id="open-google-button" class="control-btn">Открыть Google</button>
     <button id="show-log-alert-button" class="control-btn">Консоль и Alert</button>
     <button id="toggle-color-button" class="control-btn">Переключить мой цвет</button>
+    <button id="openModalBtn" class="control-btn" type="button">Регистрация</button>
   </div>
        <ul class="catalog__list"></ul>
 
@@ -41,11 +42,17 @@
       </template>
     </div>
   </section>
-
-        <script src="main.js"></script>
-        <script src="homework-7.js"></script>
-        <script src="homework-8.js"></script>
-        <script type="module" src="./homework-9.js"></script>
-        <script type="module" src="./homework-10.js"></script>
+  <div id="registerModal" class="modal">
+  <div class="modal__content">
+    <button type="button" class="modal__close">&times;</button>
+    <h2 class="modal__title">Регистрация</h2>
+    <form id="registerForm" class="modal__form">
+      <input type="text" name="name" placeholder="Имя" required />
+      <input type="email" name="email" placeholder="Email" required />
+      <input type="password" name="password" placeholder="Пароль" required minlength="6" />
+      <button type="submit" class="control-btn">Зарегистрироваться</button>
+    </form>
+  </div>
+  <script type="module" src="./main.js"></script>
 </body>
 </html>
