@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Алексей",
+      "surname": "Смирнов",
+      "email": "alexey.smirnov@example.com",
+      "age": 28,
+      "role": "Frontend-разработчик"
+    },
+    {
+      "id": 2,
+      "name": "Мария",
+      "surname": "Иванова",
+      "email": "maria.ivanova@example.com",
+      "age": 25,
+      "role": "UI/UX Дизайнер"
+    },
+    {
+      "id": 3,
+      "name": "Дмитрий",
+      "surname": "Кузнецов",
+      "email": "dmitry.k@example.com",
+      "age": 32,
+      "role": "Backend-разработчик"
+    },
+    {
+      "id": 4,
+      "name": "Елена",
+      "surname": "Соколова",
+      "email": "elena.sokolova@example.com",
+      "age": 27,
+      "role": "QA-инженер"
+    }
+  ]
+}
