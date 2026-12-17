@@ -1,11 +1,14 @@
 export class Modal {
-  constructor(modalId) {
+  constructor(modalId, buttonId, shouldCloseOnOverlay) {
     this.modal = document.getElementById(modalId);
     this.overlay = document.querySelector('#overlay');
+    this.openButton = document.getElementById(buttonId);
+    this.shouldCloseOnOverlay = shouldCloseOnOverlay;
 
-
+    this.handleOpen = this.open.bind(this);
     this.handleClose = this.close.bind(this);
 
+    this.#initOpenButton();
     this.#initCloseButton();
   }
 
@@ -13,19 +16,28 @@ export class Modal {
     this.modal.classList.add('modal-showed');
     this.overlay.classList.add('overlay-showed');
 
-
-    this.overlay.addEventListener('click', this.handleClose);
+    if (this.shouldCloseOnOverlay) {
+      this.overlay.addEventListener('click', this.handleClose);
+    }
   }
 
   close() {
     this.modal.classList.remove('modal-showed');
     this.overlay.classList.remove('overlay-showed');
 
-    this.overlay.removeEventListener('click', this.handleClose);
+    if (this.shouldCloseOnOverlay) {
+      this.overlay.removeEventListener('click', this.handleClose);
+    }
   }
 
   isOpen() {
     return this.modal.classList.contains('modal-showed');
+  }
+
+  #initOpenButton() {
+    if (this.openButton) {
+      this.openButton.addEventListener('click', this.handleOpen);
+    }
   }
 
   #initCloseButton() {
